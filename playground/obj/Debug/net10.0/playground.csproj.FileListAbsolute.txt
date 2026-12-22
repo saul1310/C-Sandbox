@@ -1,0 +1,16 @@
+C:\code\playground\playground\bin\Debug\net10.0\playground.exe
+C:\code\playground\playground\bin\Debug\net10.0\playground.deps.json
+C:\code\playground\playground\bin\Debug\net10.0\playground.runtimeconfig.json
+C:\code\playground\playground\bin\Debug\net10.0\playground.runtimeconfig.dev.json
+C:\code\playground\playground\bin\Debug\net10.0\playground.dll
+C:\code\playground\playground\bin\Debug\net10.0\playground.pdb
+C:\code\playground\playground\obj\Debug\net10.0\playground.GeneratedMSBuildEditorConfig.editorconfig
+C:\code\playground\playground\obj\Debug\net10.0\playground.AssemblyInfoInputs.cache
+C:\code\playground\playground\obj\Debug\net10.0\playground.AssemblyInfo.cs
+C:\code\playground\playground\obj\Debug\net10.0\playground.csproj.CoreCompileInputs.cache
+C:\code\playground\playground\obj\Debug\net10.0\playground.dll
+C:\code\playground\playground\obj\Debug\net10.0\refint\playground.dll
+C:\code\playground\playground\obj\Debug\net10.0\playground.pdb
+C:\code\playground\playground\obj\Debug\net10.0\playground.genruntimeconfig.cache
+C:\code\playground\playground\obj\Debug\net10.0\ref\playground.dll
+C:\code\playground\playground\obj\Debug\net10.0\playground.csproj.Up2Date
